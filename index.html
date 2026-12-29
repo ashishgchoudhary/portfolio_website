@@ -1,0 +1,571 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ashish Choudhary • Java Developer</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:75px}body{margin:0;background:#080c11;color:#f2f6fa;font:16px/1.65 Arial,sans-serif;--m:#53efc4;--b:#233039;--g:#a3b0c0}a{color:inherit;text-decoration:none}a:hover,em,b,small{color:var(--m)}em{font-style:normal}main,nav,footer{width:min(1160px,89%);margin:auto}header{position:sticky;top:0;background:#080c11f5;border-bottom:1px solid var(--b);z-index:3}nav,.row,footer,.bar{display:flex;align-items:center;justify-content:space-between;gap:20px}nav{height:78px;font-size:14px}strong{font: bold 23px monospace;letter-spacing:-1px}nav div{display:flex;gap:34px;color:#bcc6ce}.btn,button{display:inline-flex;gap:16px;align-items:center;border:1px solid #35414c;border-radius:7px;padding:12px 21px;font:600 14px Arial;color:inherit;background:none;cursor:pointer}.btn:hover,button:hover{border-color:var(--m);color:var(--m)}.primary{background:var(--m);color:#061811;border-color:var(--m)}.primary:hover{color:black;background:#95ffe0}nav .btn{padding:9px 16px;color:var(--m);border-color:#286357}
+#home{position:relative;display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:5%;padding:clamp(70px,10vh,125px) 0}#home:before{content:'';position:absolute;inset:0 -5vw;z-index:-1;background:radial-gradient(ellipse at 76% 49%,#0f584c45,transparent 49%),linear-gradient(#24354035 1px,transparent 1px),linear-gradient(90deg,#24354035 1px,transparent 1px);background-size:auto,55px 55px,55px 55px;mask-image:linear-gradient(transparent,#000 22%,#000 80%,transparent)}
+small,.mono,.links,.bar{font:13px/1.6 'Courier New',monospace}small{letter-spacing:1.5px;text-transform:uppercase;font-weight:bold}i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--m);box-shadow:0 0 12px #46ffc5;margin-right:10px}h1,h2,h3,p{margin:0}h1{font-size:clamp(60px,6.75vw,94px);line-height:.99;letter-spacing:-.065em;margin:25px 0}h3{font-size:23px;letter-spacing:-.6px}p{color:var(--g);max-width:54ch;margin:14px 0 28px}.actions,.links{display:flex;gap:14px;flex-wrap:wrap}.links{margin-top:28px;gap:25px;color:#bdc8d2}.links a:after{content:' ↗';color:var(--m)}
+figure{margin:0;background:#0b1219;border:1px solid #294047;border-radius:14px;overflow:hidden;box-shadow:0 25px 85px #0005}.bar{padding:13px 18px;color:var(--g);background:#101820;border-bottom:1px solid var(--b)}.bar:last-child{border:0;border-top:1px solid var(--b);font-size:12px}.dots{color:#ff766e;text-shadow:16px 0 #ffca62,32px 0 #50d395;margin-right:32px}button{font:13px monospace;padding:4px 9px}.art{position:relative;aspect-ratio:1.32;background:radial-gradient(#21323a 1px,transparent 1px) 0 0/20px 20px}canvas,pre{position:absolute;width:100%;height:100%}pre{margin:0;background:#0a1119;color:#d5dfea;padding:8%;font:clamp(11px,1.15vw,16px)/1.8 monospace;overflow:auto}
+section:not(#home),footer{border-top:1px solid var(--b);padding:68px 0}h2{font-size:clamp(36px,4vw,58px);letter-spacing:-.055em;line-height:1.1;margin:12px 0 32px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}article,.card{display:block;padding:28px;border:1px solid var(--b);border-radius:10px;background:#0e151d}.card:hover{border-color:var(--m)}.card h3{margin-top:14px}.card b{float:right;font-size:22px}.mono,footer{color:var(--g)}article p{margin-bottom:0}footer{padding:25px 0;font-size:14px}#contact a{overflow-wrap:anywhere}
+@media(max-width:850px){#home,.grid{grid-template-columns:1fr;gap:40px}.grid{gap:14px}nav div{display:none}nav{height:65px}#home{padding:48px 0}h1{font-size:clamp(48px,14vw,82px)}h3{font-size:20px}.bar,small{font-size:11px}.btn{padding:12px 15px}.row{flex-wrap:wrap}section:not(#home){padding:44px 0}.art{aspect-ratio:1.18}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{--m:#baff65;--g:#aeb5be;--b:#303638;background:#090b0e}header{background:#090b0ef5}nav .btn{color:var(--m);border-color:#566c41}i{box-shadow:0 0 9px var(--m)}nav div,.btn,.links{font:bold 13px monospace}.btn,.card,article{border-radius:5px}.primary:hover{background:#deffae}#home:before{background:linear-gradient(#ffffff09 1px,transparent 1px),linear-gradient(90deg,#ffffff09 1px,transparent 1px),radial-gradient(ellipse at 76% 50%,#baff6115,transparent 55%);background-size:46px 46px,46px 46px,auto}#home{padding:clamp(54px,8vh,90px) 0}h1{font-weight:800}figure{background:#101215;border-color:#393e40;border-radius:10px;box-shadow:8px 9px #171b1d,9px 10px #383e3c}.bar,.bar:last-child{background:#191c20;font-size:12px;padding:12px 16px}pre{position:relative;margin:0;padding:22px 0;background:none;color:#dce0e5;font:clamp(12px,1.05vw,15px)/1.83 monospace;counter-reset:line}pre span{display:block}pre span:before{counter-increment:line;content:counter(line);display:inline-block;width:32px;text-align:right;color:#78818c;margin-right:20px}pre span:last-child{background:#bdff610d}pre span:last-child:after{content:'▌';color:var(--m);animation:blink 1s infinite}u{color:#c99eff;text-decoration:none}mark{background:none;color:#78cbfa}@keyframes blink{50%{opacity:0}}.stats{display:flex;border-top:1px solid var(--b);justify-content:space-between;padding:27px 0;gap:18px}.stats div{display:grid;gap:2px}.stats b{font:bold 26px monospace}.stats small{font-size:11px;color:#adb2ba}article,.card{background:#101215}article h3{margin:9px 0}.three,#cards{grid-template-columns:repeat(3,1fr)}.card:hover{transform:translateY(-3px);transition:.2s}.links a:before{content:'[ ';color:var(--m)}.links a:after{content:' ]'}footer{padding:24px 0}
+@media(max-width:900px){nav div{display:none}#home,.three,#cards{grid-template-columns:100%;gap:22px}h1{font-size:min(14vw,84px)}.stats{display:grid;grid-template-columns:1fr 1fr}pre{font-size:clamp(10px,2.65vw,15px)}pre span:before{width:21px;margin-right:11px}.bar,.bar:last-child{font-size:10px;padding:10px}.links{gap:12px}figure{margin:20px 7px 0 0}.btn{padding:12px}.actions{gap:9px}}
+@media(prefers-reduced-motion:reduce){pre span:last-child:after{animation:none}}
+</style><style>
+:root{color-scheme:dark}
+body{--m:#bbfa74;--b:#293137;--g:#b2bcc4;background:#090d11}
+header{background:#090d11f5}
+header:after{content:'';display:block;background:var(--m);height:2px;width:var(--progress,0%)}
+nav{gap:12px}nav div{gap:21px}nav a.active{color:var(--m)}
+button,.btn{transition:background .2s,color .2s,transform .2s}
+button:active,.btn:active{transform:translateY(2px)}
+:focus-visible{outline:2px solid var(--m);outline-offset:3px}
+#home{grid-template-columns:1.04fr 1fr;padding:clamp(54px,8vh,102px) 0}
+#home:before{background:radial-gradient(ellipse at 78% 54%,#76ff9820,transparent 50%),linear-gradient(#819ead0b 1px,transparent 1px),linear-gradient(90deg,#819ead0b 1px,transparent 1px);background-size:auto,54px 54px,54px 54px}
+h1{letter-spacing:-.07em}h1 em{background:linear-gradient(100deg,#ccff82,#78eec0);background-clip:text;color:transparent}
+figure{box-shadow:0 30px 75px #0005;border:1px solid #39474b;background:#0d141a}
+.bar,.bar:last-child{background:#131c22;gap:6px}
+.bar button{font-size:12px;border-color:transparent;padding:6px}
+button[aria-pressed=true]{background:#baff6519;color:var(--m);border-color:#bbff6559}
+#diagram{background:radial-gradient(#32434a 0.7px,transparent 1px) 0 0/18px 18px}
+#diagram svg{display:block;width:100%;max-height:368px}
+#diagram text{font:600 13px monospace;letter-spacing:1px}
+#diagram g{transition:opacity .3s,transform .35s}
+#diagram .off{opacity:.36}
+#diagram .on{transform:translateY(-6px)}
+#diagram .trace{stroke-dasharray:4 10;animation:flow 2.5s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-70}}
+#layers{display:flex;gap:6px;padding:0 16px 10px}#layers button{flex:1;padding:8px 0;font-size:12px}
+#hint{margin:0;padding:0 16px 14px;font:13px/1.6 monospace;color:#ccd8df;min-height:56px}
+[hidden]{display:none!important}
+#cards .card{display:flex;flex-direction:column;overflow:hidden;padding:24px}
+.poster{margin:-24px -24px 24px;display:block;width:calc(100% + 48px);background:radial-gradient(ellipse at center,#20313c,#10171c);border-bottom:1px solid var(--b)}
+#cards .card p{margin-bottom:22px}
+.card .actions{margin-top:auto;align-items:center}
+.card .actions a{font:13px monospace}
+.card .actions button{padding:10px;color:var(--m)}
+dialog{width:min(550px,94vw);max-height:88dvh;background:#10171d;color:#f4f7fa;border:1px solid #405058;border-radius:14px;padding:clamp(18px,4vw,32px);box-shadow:0 30px 90px #0009}
+dialog::backdrop{background:#04090dd9;backdrop-filter:blur(7px)}
+body:has(dialog[open]){overflow:hidden}
+dialog h2{font-size:32px;margin:20px 0 8px}
+dialog p{font-size:15px;margin:10px 0 18px}
+dialog button,dialog a{padding:10px 12px}
+dialog .row{gap:10px;flex-wrap:nowrap}
+dialog .row button{flex:none}
+dialog input{background:#090e13;border:1px solid var(--b);border-radius:5px;font-size:16px;padding:11px;color:white;width:100%;min-width:0}
+dialog output,.receipt{display:block;margin:18px 0;padding:18px;background:#080e13;border:1px solid var(--b);border-radius:7px;font:14px/1.7 monospace;white-space:pre-wrap}
+dialog output{color:var(--m)}
+dialog .item{border-bottom:1px solid var(--b);padding:9px 0;overflow-wrap:anywhere}
+.item span{flex:1;min-width:0}.item input{width:auto}
+#results a{display:flex;justify-content:space-between}#results a:hover{background:#233138}
+#results{margin:12px 0}
+#keys{white-space:nowrap;padding:7px 9px}
+@media(max-width:975px){nav div{display:none}#keys{margin-left:auto}#home{grid-template-columns:100%;gap:38px}figure{margin:0}#diagram svg{max-height:330px}#cards{grid-template-columns:100%}h1{font-size:min(14vw,88px)}.poster{max-height:220px}}
+@media(max-width:520px){.bar button{font-size:11px}.bar{padding:9px}.bar .dots{display:none}#keys{font-size:11px}nav .btn{font-size:12px;padding:8px}#hint{min-height:78px}.card .actions{gap:10px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+main section > h2{font-size:clamp(32px,3.5vw,46px);letter-spacing:-.04em;margin:0 0 26px;line-height:1.15}
+
+.awards{margin:38px 0 16px}
+.credential{display:flex;flex-direction:column}
+.credential span{color:var(--g);font-size:14px;margin-bottom:auto}
+.proof{display:flex;gap:16px;flex-wrap:wrap;align-items:center;padding-top:22px}
+.proof a{color:var(--m);font-size:14px}
+.proof button{padding:8px 12px}
+dialog:has(.drive){width:min(940px,96vw)}
+.drive{width:100%;height:55dvh;border:0;background:white}
+dialog .original{display:inline-block;color:var(--m);padding-left:0}
+@media(min-width:1000px){.credentials{grid-template-columns:repeat(6,1fr)}.credentials article{grid-column:span 2}.credentials article:nth-child(-n+2){grid-column:span 3}}
+
+</style>
+</head><body>
+<header><nav><a href="#home"><strong><em>&lt;</em>AC<em>/&gt;</em></strong></a><div><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#certs">Certificates</a></div><button id="keys" aria-label="Open navigation menu">Menu ⌘ K</button><a class="btn" href="Ashish-Choudhary.pdf" download>Résumé ↓</a></nav></header>
+<main><section id="home"><div><small><i></i>Pune, India &nbsp; / &nbsp; Open to work</small>
+<h1>Ashish<br><em>Choudhary</em></h1><h3>Java Developer <em>/</em> Full Stack Trainee</h3>
+<p>A curious explorer and engineering graduate from YCCE, Nagpur, currently based in Pune, passionate about technology, learning, and building innovative solutions.</p>
+<div class="actions"><a class="btn primary" href="#projects">View projects ↓</a><a class="btn" href="#contact">Get in touch</a></div>
+<div class="links"><a href="https://github.com/ashishgchoudhary">GitHub</a><a href="https://www.linkedin.com/in/ashishgchoudhary/">LinkedIn</a><a href="https://leetcode.com/u/AashishC/">LeetCode</a></div></div>
+<figure><div class="bar"><span class="dots">●</span><button id="visual" aria-pressed="true">Stack explorer</button><button id="code" aria-pressed="false">Developer.java</button><button id="copy" hidden>Copy</button></div>
+<div id="explorer"><div id="diagram"></div><div id="layers"></div><p id="hint" aria-live="polite"></p></div><pre hidden><span><u>public class</u> <mark>Developer</mark> {</span><span>  String name = <em>"Ashish Choudhary"</em>;</span><span>  String city = <em>"Pune, India"</em>;</span><span> </span><span>  String[] stack = {</span><span>    <em>"Java", "SQL", "JDBC"</em>,</span><span>    <em>"JavaScript", "Node.js"</em></span><span>  };</span><span> </span><span>  String learning = <em>"React.js"</em>;</span><span>  <u>boolean</u> openToWork = <mark>true</mark>;</span><span>}</span></pre>
+<div class="bar"><em><i></i>AVAILABLE FOR WORK</em><span>AC / 2026</span></div></figure></section>
+<div class="stats"><div><b>6 mo</b><small>Java internship</small></div><div><b>3</b><small>Featured projects</small></div><div><b>4 ★</b><small>Java · HackerRank</small></div><div><b>5</b><small>Certificates</small></div><div><b>Finalist</b><small>SEED Hackathon 2026</small></div></div><section id="about"><h2>About me</h2><div class="grid"><div><p>I’m looking for my first full-time Java developer role in Pune. I completed six months of Core Java training and now build web applications while learning React.js.</p><p>I practise Java and SQL on LeetCode, focusing on arrays, strings, hash maps and database joins.</p><a href="https://www.hackerrank.com/profile/choudharyjc19159"><em>HackerRank · Java ★★★★ ↗</em></a></div><article><small>Oct 2022 – Jun 2026</small><h3>B.Tech in Computer Science and Engineering</h3><p>Artificial Intelligence and Machine Learning<br>Yeshwantrao Chavan College of Engineering (YCCE), Nagpur</p><br><b>CGPA 7.5</b></article></div></section><section id="projects"><h2>Featured projects</h2><p>Try the interactive demos or explore the source code on GitHub.</p><div class="grid" id="cards"></div><h3 class="awards">Achievements</h3><div class="grid"><article class="credential" id="seed"><small>Team AINova</small><h3>SEED Hackathon 2026 Finalist</h3><span>Boston University and George Washington University</span><div class="proof"><button data-preview="SEED Hackathon 2026 Finalist" aria-label="Preview SEED Hackathon certificate">Preview</button><a target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1uV3Fnf3T3o04aqCLNP1YOIb-TprwF3ZQ/view?usp=sharing" aria-label="View SEED Hackathon certificate on Google Drive">View certificate ↗</a></div></article><article class="credential"><small>YCCE TBI Foundation</small><h3>Inter-Department Innovation Contest 2025</h3><span>Finalist evaluation · Oct 2025</span><div class="proof"><button data-preview="Inter-Department Innovation Contest 2025" aria-label="Preview Inter-Department Innovation Contest 2025">Preview</button><a target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1Tu_ytNy_MvSKJwGBlN-Pb--qyBTtqkMB/view?usp=sharing" aria-label="View Inter-Department Innovation Contest 2025 certificate on Google Drive">View certificate ↗</a></div></article></div></section>
+<section id="experience"><h2>Experience and training</h2><div class="grid"><article><small>Ongoing</small><h3>Java Full Stack Developer Trainee</h3><p>BitCode Technologies · Pune<br>Studying frontend and backend development, with a current focus on reusable React components.</p></article><article><small>Nov 2025 – Apr 2026</small><h3>Java Developer Intern</h3><p>We Intern<br>Completed six months of Core Java and OOP training. Used Eclipse to practise classes, objects, constructors and methods.</p><div class="proof"><button data-preview="Java Developer Internship" aria-label="Preview Java Developer Internship">Preview</button><a target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/13hKTC6P16YMu3ZmNd44Z516xdq6PMT3q/view?usp=sharing" aria-label="View Java Developer Internship certificate on Google Drive">View certificate ↗</a></div></article></div></section>
+<section id="skills"><h2>Technical skills</h2><div class="grid"><article><h3>Java &amp; databases</h3><p>Java · C · OOP · Collections · Exception handling · JDBC · Hibernate basics · MySQL · Oracle Database · SQL joins, aggregates and CRUD</p></article><article><h3>Web development</h3><p>HTML5 · CSS3 · JavaScript · Angular · React.js · Node.js · Express.js · REST APIs · JSON · Client-server architecture</p></article><article><h3>Tools</h3><p>Git · GitHub · Eclipse · Visual Studio Code · Postman</p></article><article><h3>Computer science</h3><p>Data structures and algorithms · DBMS · Operating systems · Computer networks</p></article></div></section><section id="certs"><h2>Certificates</h2><div class="grid credentials"><article class="credential"><small>Oracle</small><h3>Oracle Cloud Infrastructure 2025 Certified Foundations Associate</h3><span>Nov 2025</span><div class="proof"><button data-preview="Oracle Cloud Infrastructure 2025 Certified Foundations Associate" aria-label="Preview Oracle Cloud Infrastructure 2025 Certified Foundations Associate">Preview</button><a target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1auNQcA6GpgFJHK0uhDI8NxUHNq5Wfhbl/view?usp=sharing" aria-label="View Oracle Cloud Infrastructure 2025 Certified Foundations Associate certificate on Google Drive">View certificate ↗</a></div></article><article class="credential"><small>Board Infinity · Coursera</small><h3>Fundamentals of Java Programming</h3><span>Mar 2025</span><div class="proof"><button data-preview="Fundamentals of Java Programming" aria-label="Preview Fundamentals of Java Programming">Preview</button><a target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1vwOHWAJuwmbZiSTUCbje3e78U2nwxGsq/view?usp=sharing" aria-label="View Fundamentals of Java Programming certificate on Google Drive">View certificate ↗</a></div></article><article class="credential"><small>IBM · Coursera</small><h3>Introduction to Artificial Intelligence (AI)</h3><span>Apr 2025</span><div class="proof"><button data-preview="Introduction to Artificial Intelligence (AI)" aria-label="Preview Introduction to Artificial Intelligence (AI)">Preview</button><a target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/16kyCR6fiHRwYX3Dt0uXg2kAn7OE-RqXX/view?usp=sharing" aria-label="View Introduction to Artificial Intelligence (AI) certificate on Google Drive">View certificate ↗</a></div></article><article class="credential"><small>Infosys</small><h3>Artificial Intelligence for All</h3><span>Mar 2025</span><div class="proof"><button data-preview="Artificial Intelligence for All" aria-label="Preview Artificial Intelligence for All">Preview</button><a target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1MO6n47VOBm5z5V8fDQ4xysy5DfqcsFrw/view?usp=sharing" aria-label="View Artificial Intelligence for All certificate on Google Drive">View certificate ↗</a></div></article><article class="credential"><small>GDSC · YCCE</small><h3>UI/UX Design Seminar</h3><span>Participation · Apr 2022</span><div class="proof"><button data-preview="UI/UX Design Seminar" aria-label="Preview UI/UX Design Seminar">Preview</button><a target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1Wp1sZkkXhcS5MZ2bHYo45XsOP_9DDLng/view?usp=sharing" aria-label="View UI/UX Design Seminar certificate on Google Drive">View certificate ↗</a></div></article></div></section><section id="contact"><h2>Contact</h2><p>Open to Java and software development roles in Pune.</p><a href="mailto:ashishgovindchoudhary@gmail.com"><em>ashishgovindchoudhary@gmail.com ↗</em></a><div class="links"><a href="Ashish-Choudhary.pdf" download>Download résumé ↓</a><a href="#certs">Certificates</a></div></section>
+<footer>Ashish Choudhary<a href="#home">Back to top ↑</a></footer></main>
+<script>
+const projects=[
+['Chain of Command','akulkarni14/chain-of-command-mcp','Our three-person team built an AI research system. I added checks for conflicting claims, outdated evidence, biased sources and missing steps to keep errors from spreading between agents.','MCP · LLMs · Dec 2026'],
+['RFID Smart Trolley','RFID-POS-System-with-Website','I connected a smart trolley to a billing system. Its LCD displays product details, the running total and payment confirmation in real time.','RFID · IoT · UPI · Since Jul 2025'],
+['Full-Stack To-Do App','todo-api-node','I connected a JavaScript interface to an Express API so users can create, edit, complete and delete tasks through GET, POST, PATCH and DELETE requests.','Node.js · Express.js']];
+const copy=document.querySelector('#copy');
+copy.onclick=async function(){
+const pre=document.querySelector('pre');
+try{await navigator.clipboard.writeText(pre.innerText);copy.textContent='Copied!'}
+catch{getSelection().selectAllChildren(pre);copy.textContent='Selected'}
+setTimeout(function(){copy.textContent='Copy'},2000)}
+</script><dialog aria-labelledby="title"><div class="row"><small id="tag"></small><button id="close" aria-label="Close">✕</button></div><h2 id="title"></h2><div id="body"></div></dialog><script>
+const $=s=>document.querySelector(s);
+const colors=['#c0ff81','#6ce7e9','#b49aff'];
+const layers=['Frontend','Backend','Database'];
+const notes=['React & JavaScript · A shopper scans an item and sees the new total on screen.','Java / Node.js · The server checks the product ID and calculates the new total.','SQL · A product lookup retrieves the name and price for a scanned tag.'];
+const icons=[
+'<rect x="-44" y="-36" width="88" height="72" rx="7"/><path d="M-44 -16H44M-31 -26h2m8 0h2M-12 -4l-14 14 14 14M12 -4l14 14-14 14M4 -4l-8 28"/>',
+'<rect x="-35" y="-35" width="70" height="70" rx="7"/><rect x="-18" y="-18" width="36" height="36"/>'+[-20,0,20].map(x=>`<path d="M${x} -35v-15M${x} 35v15M-35 ${x}h-15M35 ${x}h15"/>`).join(''),
+'<ellipse cy="-23" rx="36" ry="16"/><path d="M-36 -23v46a36 16 0 0 0 72 0v-46M-36 0a36 16 0 0 0 72 0"/>'
+];
+function plate(i){
+ const y=91+i*74,c=colors[i];
+ return `<g id="plate${i}" stroke="${c}" fill="none">
+ <path d="M84 ${y}l135 -68 135 68v12l-135 68-135-68Z" fill="#132329"/>
+ <path d="M84 ${y}l135 68 135-68v12l-135 68-135-68Z" fill="${c}" fill-opacity=".22"/>
+ <path d="M99 ${y}l120 -60 120 60-120 60Z" stroke-opacity=".4" class="trace"/>
+ <g transform="translate(219 ${y}) scale(1 .55) rotate(45)" stroke-width="4" stroke-linecap="round">${icons[i]}</g>
+ <path d="M354 ${y}h24l16-16h82" stroke-opacity=".7"/><circle cx="354" cy="${y}" r="4" fill="${c}"/>
+ <text x="395" y="${y-24}" stroke="none" fill="${c}">${layers[i]}</text>
+ <text x="35" y="${y+5}" fill="${c}" stroke="none">0${i+1}</text></g>`
+}
+$('#diagram').innerHTML='<svg viewBox="0 0 510 335" aria-label="Three layers of a web application" role="img"><path d="M84 90V240M354 90V240" stroke="#bededf" stroke-dasharray="3 5"/>'+[2,1,0].map(plate).join('')+'</svg>';
+function choose(n){
+ layers.forEach((name,i)=>{
+  $('#plate'+i).setAttribute('class',n===i?'on':n===-1?'':'off');
+  $('#layers').children[i].setAttribute('aria-pressed',i===n)
+ });
+ $('#hint').textContent=notes[n]||'Select a layer to explore how a product scan could travel through a web app.';
+}
+layers.forEach((name,i)=>{
+ const b=document.createElement('button');b.textContent=name;
+ b.onclick=()=>choose(b.getAttribute('aria-pressed')==='true'?-1:i);
+ $('#layers').append(b);$('#plate'+i).style.cursor='pointer';$('#plate'+i).onclick=()=>b.click()
+});
+choose(-1);
+function tab(code){
+ $('#explorer').hidden=code;$('pre').hidden=copy.hidden=!code;
+ $('#visual').setAttribute('aria-pressed',!code);$('#code').setAttribute('aria-pressed',code)
+}
+$('#visual').onclick=()=>tab(false);$('#code').onclick=()=>tab(true);
+const dialog=$('dialog'),box=$('#body');
+$('#close').onclick=()=>dialog.close();
+function openPanel(title,markup,tag='Interactive simulation'){
+ $('#title').textContent=title;$('#tag').textContent=tag;box.innerHTML=markup;
+ dialog.showModal();dialog.scrollTop=0;
+}
+const pictures=[
+ '<path d="M55 80H105L145 36H210L258 80H305M105 80L145 124H210L258 80M105 80H258"/>'+[[55,80],[145,36],[145,80],[145,124],[210,36],[210,80],[210,124],[305,80]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="10" fill="#18251d"/>`).join('')+'<path d="M300 80l4 4 7-9"/>',
+ '<path d="M100 36h23l19 72h80l16-52h-108M154 56l8 52M185 56v52M216 56l-9 52M135 82h95"/><circle cx="154" cy="124" r="7"/><circle cx="211" cy="124" r="7"/><path d="M247 37q18 14 0 28M256 28q30 23 0 46M266 19q42 32 0 64"/>',
+ [30,69,108].map((y,i)=>`<rect x="98" y="${y}" width="164" height="30" rx="7"/><path d="M140 ${y+15}h${93-i*15}"/>${i<2?'<path d="M110 '+(y+14)+'l6 6 10-12"/>':'<circle cx="118" cy="123" r="6"/>'}`).join('')
+];
+projects.forEach(([name,path,desc,stack],i)=>{
+ const el=document.createElement('article');el.className='card';
+ el.innerHTML=`<svg class="poster" viewBox="0 0 360 160" aria-hidden="true" stroke="${colors[i]}" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round">${pictures[i]}</svg><small style="color:${colors[i]}">${stack}</small><h3>${name}</h3><p>${desc}</p><div class="actions"><button>${['Test evidence','Scan items','Try the API'][i]} →</button><a href="https://github.com/${path.includes('/')?path:'ashishgchoudhary/'+path}">GitHub ↗</a></div>`;
+ el.querySelector('button').onclick=()=>[research,cart,todo][i]();
+ $('#cards').append(el)
+});
+function research(){
+ openPanel(projects[0][0],'<p>Two agents report a sample train fare. Pick the evidence a reviewer receives.</p><div class="actions" id="cases"></div><div class="receipt"></div><output aria-live="polite"></output>');
+ const scenarios=[['Match','₹120 · today','ACCEPT → Both current sources agree. Report ₹120.'],['Conflict','₹150 · today','HOLD → The prices differ. Ask for a third source before reporting a fare.'],['Outdated','₹120 · last year','RECHECK → The price matches, but the second source is stale. Request a fresh quote.']];
+ scenarios.forEach(([name,b,result],i)=>{
+  const button=document.createElement('button');button.textContent=name;
+  button.onclick=()=>{
+   for(const x of $('#cases').children)x.setAttribute('aria-pressed',x===button);
+   $('.receipt').textContent='01  Plan    Verify today’s fare\n02  Agent A   ₹120 · today\n03  Agent B   '+b;
+   $('output').textContent='04  Review\n'+result
+  };$('#cases').append(button);if(i===1)button.click()
+ })
+}
+function cart(){
+ openPanel(projects[1][0],'<p>Tap an item to simulate scanning its RFID tag. Repeat a scan to add another unit.</p><div id="items"></div><output aria-live="polite"></output><div class="actions"><button id="undo">Undo scan</button><button id="reset">Clear trolley</button></div>');
+ const items=[['Milk',32],['Bread',45],['Apples',80]],scans=[];
+ function draw(){
+  let total=0;
+  items.forEach(([name,price],i)=>{
+   const count=scans.filter(n=>n===i).length;total+=count*price;
+   $('#items').children[i].firstChild.textContent=name+' × '+count+'  ·  ₹'+price*count
+  });
+  $('output').textContent=scans.length+' units   /   Total ₹'+total;
+  $('#undo').disabled=$('#reset').disabled=!scans.length
+ }
+ items.forEach(([name,price],i)=>{
+  const row=document.createElement('div');row.className='row item';
+  row.innerHTML='<span></span><button>+ Scan ₹'+price+'</button>';
+  row.lastChild.onclick=()=>{scans.push(i);draw()};$('#items').append(row)
+ });
+ $('#undo').onclick=()=>{scans.pop();draw()};$('#reset').onclick=()=>{scans.length=0;draw()};draw()
+}
+function todo(){
+ openPanel(projects[2][0],'<p>Edit this temporary task list to see the corresponding HTTP requests. All changes stay in this demo.</p><form class="row"><input required maxlength="65" aria-label="New task" placeholder="Add a task"><button>Add</button></form><div id="tasks"></div><output aria-live="polite">GET /tasks → 200 OK</output>');
+ let id=0;
+ function add(name){
+  const path='/tasks/'+(++id),row=document.createElement('div');row.className='row item';
+  row.innerHTML='<input type="checkbox"><span></span><button>Delete</button>';
+  const [check,label,del]=row.children;label.textContent=name;check.setAttribute('aria-label','Complete '+name);
+  check.onchange=()=>{label.style.textDecoration=check.checked?'line-through':'';$('output').textContent='PATCH '+path+' → 200 OK\ncompleted: '+check.checked};
+  del.onclick=()=>{row.remove();$('output').textContent='DELETE '+path+' → 204 No Content'};
+  $('#tasks').append(row)
+ }
+ add('Review database queries');add('Test the API');
+ $('form').onsubmit=e=>{e.preventDefault();const input=$('form input');if(!input.value.trim())return;add(input.value.trim());input.value='';$('output').textContent='POST /tasks → 201 Created';input.focus()}
+}
+function menu(){
+ openPanel('Jump to…','<input type="search" aria-label="Search portfolio" placeholder="Search sections or demos"><div id="results"></div>','Portfolio menu · Ctrl / ⌘ K');
+ const options=[...['Home','About','Projects','Experience','Skills','Arcade','Certificates','Contact'].map((x,i)=>[x,'#'+['home','about','projects','experience','skills','games','certs','contact'][i]]),...projects.map(([x],i)=>['Demo · '+x,[research,cart,todo][i]])];
+ const input=$('dialog input');input.focus();
+ input.oninput=()=>{
+  const list=$('#results');list.replaceChildren();
+  for(const [name,target] of options){
+   if(!name.toLowerCase().includes(input.value.toLowerCase().trim()))continue;
+   const a=document.createElement('a');a.textContent=name+' ↗';a.href=typeof target==='string'?target:'#';
+   a.onclick=e=>{dialog.close();if(typeof target==='function'){e.preventDefault();target()}};
+   list.append(a)
+  }
+  if(!list.children.length)list.textContent='No matches. Try “Skills” or “Projects”.'
+ };input.oninput();input.onkeydown=e=>{if(e.key==='Enter')$('#results a')?.click()}
+}
+$('#keys').onclick=menu;
+document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();if(dialog.open)dialog.close();else menu()}});
+function progress(){
+ document.documentElement.style.setProperty('--progress',100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)+'%');
+ for(const a of document.querySelectorAll('nav div a')){
+  const rect=$(a.hash).getBoundingClientRect();a.classList.toggle('active',rect.top<=120&&rect.bottom>120)
+ }
+}
+window.addEventListener('scroll',progress,{passive:true});progress()
+
+for(const button of document.querySelectorAll('[data-preview]')){
+ button.onclick=function(){
+  const original=button.nextElementSibling.cloneNode(true);
+  original.className='original';
+  original.textContent='Open in Google Drive ↗';
+  const frame=document.createElement('iframe');
+  frame.className='drive';
+  frame.title=button.dataset.preview;
+  frame.src=original.href.replace('/view?usp=sharing','/preview');
+  openPanel(frame.title,'','Certificate preview');
+  box.append(original,frame);
+ }
+}
+dialog.addEventListener('close',()=>box.querySelector('.drive')?.remove());
+
+</script><script>
+(function redMouseFlare(){
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const surface = document.createElement('canvas');
+  surface.setAttribute('aria-hidden','true');
+  surface.style.cssText='position:fixed;inset:0;width:100%;height:100%;z-index:9999;pointer-events:none;mix-blend-mode:screen';
+  const ctx = surface.getContext('2d');
+  if(!ctx) return;
+  document.body.appendChild(surface);
+
+  // Paint the light once and reuse it along the cursor path.
+  const light = document.createElement('canvas');
+  light.width = light.height = 256;
+  const brush = light.getContext('2d');
+  const glow = brush.createRadialGradient(128,128,0,128,128,128);
+  glow.addColorStop(0,'#ff8875');
+  glow.addColorStop(.07,'#ff3023');
+  glow.addColorStop(.24,'#ff0a0a96');
+  glow.addColorStop(.55,'#ee001037');
+  glow.addColorStop(1,'#ff000000');
+  brush.fillStyle = glow;
+  brush.fillRect(0,0,256,256);
+
+  let trail = [], frame = 0;
+  function clearFlare(){
+    cancelAnimationFrame(frame);
+    frame = 0;
+    trail = [];
+    ctx.clearRect(0,0,innerWidth,innerHeight);
+  }
+  function resizeFlare(){
+    clearFlare();
+    const scale = Math.min(devicePixelRatio || 1,1.5);
+    surface.width = Math.round(innerWidth * scale);
+    surface.height = Math.round(innerHeight * scale);
+    ctx.setTransform(scale,0,0,scale,0,0);
+  }
+  function shine(x,y,w,h,alpha){
+    ctx.globalAlpha = alpha;
+    ctx.drawImage(light,x-w/2,y-h/2,w,h);
+  }
+  function drawFlare(now){
+    frame = 0;
+    ctx.clearRect(0,0,innerWidth,innerHeight);
+    const head = trail[trail.length-1];
+    if(!head || now-head.time >= 460) { trail=[]; return; }
+    ctx.globalCompositeOperation = 'lighter';
+    const fade = Math.min(1,(460-now+head.time)/380);
+    shine(head.x,head.y,178,178,.35*fade);
+    for(const point of trail){
+      const life = Math.min(1,1-(now-point.time)/290);
+      if(life<=0) continue;
+      const width = 6+life*33;
+      shine(point.x,point.y,width,width,.32*life*life);
+    }
+    shine(head.x,head.y,84,5,.72*fade);
+    shine(head.x,head.y,17,17,.92*fade);
+    frame = requestAnimationFrame(drawFlare);
+  }
+  function followMouse(event){
+    if(event.pointerType!=='mouse'||reduced.matches) return;
+    const x=event.clientX, y=event.clientY, time=performance.now();
+    const prev=trail[trail.length-1];
+    if(!prev || time-prev.time>110 || Math.hypot(x-prev.x,y-prev.y)>240){
+      trail=[{x,y,time}];
+    }else{
+      const steps=Math.ceil(Math.hypot(x-prev.x,y-prev.y)/5);
+      if(!steps) return;
+      for(let i=1;i<=steps;i++){
+        const t=i/steps;
+        trail.push({x:prev.x+(x-prev.x)*t,y:prev.y+(y-prev.y)*t,time:prev.time+(time-prev.time)*t});
+      }
+      trail=trail.slice(-65);
+    }
+    if(!frame) frame=requestAnimationFrame(drawFlare);
+  }
+  resizeFlare();
+  window.addEventListener('pointermove',followMouse,{passive:true});
+  window.addEventListener('resize',resizeFlare);
+  window.addEventListener('blur',clearFlare);
+  document.documentElement.addEventListener('pointerleave',clearFlare);
+  reduced.addEventListener('change',clearFlare);
+})();
+</script>
+<style>
+#games{scroll-margin-top:12px}
+#games>p{max-width:65ch}
+.ac-games{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.ac-game{display:flex;flex-direction:column;padding:0;overflow:hidden;background:#10161c;border:1px solid #303939;border-radius:12px;transition:transform .24s,border-color .24s}
+.ac-game:hover,.ac-game:focus-within{transform:translateY(-4px);border-color:var(--accent)}
+.ac-game svg{width:100%;display:block;background:radial-gradient(ellipse at center,var(--wash),transparent 73%),radial-gradient(#ffffff12 1px,transparent 1px) 0 0/14px 14px,#0a1016;border-bottom:1px solid #ffffff12}
+.ac-game h3{font-size:21px;margin:19px 18px 0}
+.ac-game p{font-size:14px;margin:6px 18px 18px}
+.ac-game footer{width:auto;margin:auto 18px 18px;padding:14px 0 0;font:12px monospace;gap:6px}
+.ac-game button,#playbox button{font:600 14px Arial;padding:10px 13px;justify-content:center;touch-action:manipulation;color:var(--accent);border-color:var(--accent);border-radius:7px}
+.ac-game button:hover,#playbox button:hover{background:var(--wash)}
+#playbox{width:min(500px,95vw);padding:20px;max-height:94dvh}
+#playbox h2{margin:0;font-size:26px}
+#playbox .row{margin-bottom:12px}
+#playbox p{margin:8px 0 14px}
+#playbox output{margin:12px 0;padding:10px;text-align:center;color:var(--accent)}
+#playbox .squares{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;width:min(300px,100%);margin:12px auto}
+#playbox .squares button{aspect-ratio:1;font-size:36px;background:#19232b;border-color:#32424e;padding:0}
+#playbox .squares .win{color:#091219;background:var(--accent)}
+#playbox canvas{display:block;width:min(100%,340px,43dvh);margin:auto;border:1px solid #364453;border-radius:6px;touch-action:none}
+#playbox .pad{display:flex;gap:8px;justify-content:center;margin:12px auto}
+#playbox .pad button{font-size:20px;min-width:44px}
+#playbox .target{width:100%;height:220px;margin:8px 0;color:white;font-size:21px;user-select:none}
+#playbox .prompt{padding:16px;background:#080e12;line-height:1.7;font:17px/1.7 monospace;white-space:pre-wrap}
+#playbox textarea{width:100%;background:#151d23;color:white;font:16px/1.5 monospace;padding:12px;border-radius:6px;border:1px solid #485667;resize:vertical}
+@media(max-width:1090px){.ac-games{grid-template-columns:repeat(2,1fr)}nav div{display:none}#keys{margin-left:auto}}
+@media(max-width:550px){.ac-games{grid-template-columns:1fr}.ac-game svg{height:140px}}
+</style>
+<section id="games"><h2>Developer Arcade</h2><p>Play a quick round or challenge a friend. Personal bests stay in this browser.</p><div class="ac-games"></div></section>
+<dialog id="playbox" aria-labelledby="gameName">
+<div class="row"><h2 id="gameName"></h2><button id="exitGame" aria-label="Close game">✕</button></div>
+<div id="stage"></div>
+<output id="gameMsg" aria-live="polite"></output>
+<div class="row"><span id="record"></span><button id="restartGame">Restart</button></div>
+</dialog>
+<script>
+(function arcade(){
+ const games=document.getElementById('games'), panel=document.getElementById('playbox');
+ const stage=document.getElementById('stage'), status=document.getElementById('gameMsg');
+ const find=s=>stage.querySelector(s);
+ const certs=document.getElementById('certs');
+ if(certs)certs.before(games);
+ const nav=document.querySelector('nav a[href="#certs"]');
+ if(nav)nav.insertAdjacentHTML('beforebegin','<a href="#games">Arcade</a>');
+ const titles=['Tic-Tac-Toe','Snake','Typing Test','Reaction Time'];
+ const desc=['Two players, one board. Get three in a row.','Collect fruit and steer clear of your tail.','Type a short passage for speed and accuracy.','Wait for green, then tap as fast as you can.'];
+ const accents=['#bbfa74','#55dfeb','#bea1ff','#ff916f'];
+ const art=[
+ '<path d="M113 22v106M147 22v106M77 58h106M77 92h106" opacity=".45"/><path d="M86 31l19 19m0-19L86 50m35 16l18 18m0-18l-18 18m34 16l19 19m0-19l-19 19"/><circle cx="164" cy="41" r="11"/><circle cx="96" cy="76" r="11"/><path d="M78 23l104 104" stroke="white" stroke-width="2"/>',
+ '<path d="M65 109h54V78H86V42h69v52h28" stroke-width="16"/><circle cx="185" cy="94" r="9" fill="#55dfeb"/><circle cx="187" cy="91" r="2" fill="#07121a" stroke="none"/><circle cx="191" cy="43" r="8" fill="#ff7066" stroke="none"/>',
+ '<rect x="49" y="42" width="162" height="77" rx="10"/>'+Array.from({length:16},(_,i)=>'<rect x="'+(61+i%8*18)+'" y="'+(54+Math.floor(i/8)*19)+'" width="10" height="9" rx="2"/>').join('')+'<path d="M95 101h70M100 25h60" />',
+ '<circle cx="130" cy="75" r="51" opacity=".3"/><circle cx="130" cy="75" r="40" stroke-dasharray="2 8"/><path d="M137 37l-33 44h22l-5 30 34-45h-23Z" fill="#ff916f"/>'
+ ];
+ let current,cleanup=()=>{},records=[0,0,0,0];
+ function best(i){
+  if(i===0)return '2 players';
+  return records[i]?'Best '+records[i]+['',' pts',' WPM',' ms'][i]:'No score yet'
+ }
+ function save(value){
+  if(!records[current]||(current===3?value<records[current]:value>records[current])){
+   records[current]=value;
+   try{localStorage.setItem('ac-best-'+current,value)}catch{}
+   document.getElementById('record').textContent=best(current);
+   document.getElementById('best'+current).textContent=best(current);
+  }
+ }
+ function color(el,i){
+  el.style.setProperty('--accent',accents[i]);el.style.setProperty('--wash',accents[i]+'20')
+ }
+ titles.forEach((title,i)=>{
+  try{records[i]=Number(localStorage.getItem('ac-best-'+i))||0}catch{}
+  const card=document.createElement('article');card.className='ac-game';color(card,i);
+  card.innerHTML='<svg aria-hidden="true" viewBox="0 0 260 150" fill="none" stroke="var(--accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">'+art[i]+'</svg><h3>'+title+'</h3><p>'+desc[i]+'</p><footer><span id="best'+i+'">'+best(i)+'</span><button aria-label="Play '+title+'">Play ↗</button></footer>';
+  card.querySelector('button').onclick=function(){
+   current=i;color(panel,i);document.getElementById('gameName').textContent=title;
+   panel.showModal();restart()
+  };
+  games.querySelector('.ac-games').append(card)
+ });
+ function restart(){
+  cleanup();cleanup=()=>{};stage.replaceChildren();panel.scrollTop=0;
+  document.getElementById('record').textContent=best(current);
+  [tic,snake,typing,reaction][current]()
+ }
+ document.getElementById('restartGame').onclick=restart;
+ document.getElementById('exitGame').onclick=()=>panel.close();
+ panel.addEventListener('close',()=>{cleanup();cleanup=()=>{}});
+ document.addEventListener('keydown',e=>{
+  if(panel.open&&(e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();e.stopImmediatePropagation();panel.close()}
+ },true);
+ function tic(){
+  stage.innerHTML='<p>Take turns on the same device. X starts.</p><div class="squares"></div>';
+  let player='X',over=false;
+  const cells=[],lines=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
+  status.textContent='X to play';
+  for(let i=0;i<9;i++){
+   const b=document.createElement('button');cells.push(b);find('.squares').append(b);b.setAttribute('aria-label','Square '+(i+1));
+   b.onclick=function(){
+    if(over||b.textContent)return;
+    b.textContent=player;b.setAttribute('aria-label','Square '+(i+1)+' '+player);
+    if(player==='O')b.style.color='#66d7ff';
+    const win=lines.find(line=>line.every(n=>cells[n].textContent===player));
+    if(win){over=true;status.textContent=player+' wins!';win.forEach(n=>{cells[n].style.color='';cells[n].className='win'});return}
+    if(cells.every(c=>c.textContent)){over=true;status.textContent='Draw';return}
+    player=player==='X'?'O':'X';status.textContent=player+' to play'
+   }
+  }
+ }
+ function snake(){
+  stage.innerHTML='<p>Use arrow keys, WASD, swipe or tap. Space pauses.</p><canvas width="400" height="400" aria-label="Snake game board"></canvas><div class="pad"><button>←</button><button>↑</button><button>↓</button><button>→</button></div><button id="runSnake">Start</button>';
+  const board=find('canvas'),ctx=board.getContext('2d'),run=find('#runSnake');
+  let body=[210,209,208],food=215,dir=1,next=1,timer=null,ended=false;
+  function draw(){
+   ctx.fillStyle='#081218';ctx.fillRect(0,0,400,400);
+   ctx.fillStyle='#243640';
+   for(let i=0;i<400;i++)ctx.fillRect(i%20*20,Math.floor(i/20)*20,2,2);
+   body.forEach((p,i)=>{ctx.fillStyle=i?'#45bbc6':'#bbff84';ctx.fillRect(p%20*20+1,Math.floor(p/20)*20+1,18,18)});
+   ctx.fillStyle='#ff7068';ctx.beginPath();ctx.arc(food%20*20+10,Math.floor(food/20)*20+10,8,0,Math.PI*2);ctx.fill()
+  }
+  function pause(){clearInterval(timer);timer=null;run.textContent='Resume';status.textContent='Paused · '+(body.length-3)+' pts'}
+  function end(label){pause();ended=true;status.textContent=label+' · '+(body.length-3)+' pts';run.textContent='Play again'}
+  function tick(){
+   dir=next;const h=body[0],p=h+dir;
+   if(p<0||p>=400||(dir===1&&h%20===19)||(dir===-1&&h%20===0)||body.slice(0,-1).includes(p)){end('Game over');return}
+   body.unshift(p);
+   if(p===food){
+    save(body.length-3);
+    if(body.length===400){draw();end('Board cleared!');return}
+    do{food=Math.floor(Math.random()*400)}while(body.includes(food))
+   }else body.pop();
+   draw();status.textContent=(body.length-3)+' pts'
+  }
+  function start(){timer=setInterval(tick,155);run.textContent='Pause';status.textContent=(body.length-3)+' pts'}
+  run.onclick=function(){if(ended)restart();else if(timer)pause();else start()};
+  function steer(d){if(ended||d===-dir)return;next=d;if(!timer)start()}
+  const map={arrowleft:-1,a:-1,arrowright:1,d:1,arrowup:-20,w:-20,arrowdown:20,s:20};
+  function key(e){
+   if(e.ctrlKey||e.metaKey||e.altKey)return;
+   const d=map[e.key.toLowerCase()];
+   if(d){e.preventDefault();steer(d)}
+   if(e.code==='Space'){e.preventDefault();if(!e.repeat)run.click()}
+  }
+  stage.querySelectorAll('.pad button').forEach((b,i)=>b.onclick=()=>steer([-1,-20,20,1][i]));
+  board.onpointerdown=e=>{board.setPointerCapture(e.pointerId);const x=e.clientX,y=e.clientY;
+   board.onpointerup=ev=>{const a=ev.clientX-x,b=ev.clientY-y;if(Math.max(Math.abs(a),Math.abs(b))>10)steer(Math.abs(a)>Math.abs(b)?Math.sign(a):20*Math.sign(b))}};
+  function blur(){if(timer)pause()}
+  window.addEventListener('keydown',key);window.addEventListener('blur',blur);
+  cleanup=()=>{clearInterval(timer);window.removeEventListener('keydown',key);window.removeEventListener('blur',blur)};
+  draw();status.textContent='Ready · 0 pts'
+ }
+ function typing(){
+  const text='A good developer tests small changes, reads error messages carefully, and writes clear code that the next person can understand.';
+  stage.innerHTML='<p>Match the passage exactly. Timing starts on your first keystroke. Correct red letters to finish.</p><div class="prompt"></div><textarea aria-label="Type the passage" rows="4" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Start typing here"></textarea>';
+  const field=find('textarea'),prompt=find('.prompt');
+  prompt.textContent=text;field.maxLength=text.length;field.onpaste=field.ondrop=e=>e.preventDefault();
+  let started=0,interval,attempts=0,errors=0,last='';
+  function update(){
+   const elapsed=(performance.now()-started)/1000;
+   const speed=Math.round(field.value.length*12/Math.max(elapsed,1));
+   const accuracy=Math.round(100*(1-errors/Math.max(1,attempts)));
+   status.textContent=speed+' WPM · '+accuracy+'% · '+elapsed.toFixed(1)+'s';
+   if(field.value===text){clearInterval(interval);field.disabled=true;save(speed);status.textContent='Finished · '+status.textContent}
+  }
+  field.oninput=function(){
+   if(!started){started=performance.now();interval=setInterval(update,150)}
+   const value=field.value;prompt.replaceChildren();
+   let left=0,right=0;
+   while(left<value.length&&value[left]===last[left])left++;
+   while(right<Math.min(last.length,value.length)-left&&last[last.length-1-right]===value[value.length-1-right])right++;
+   for(let i=left;i<value.length-right;i++){attempts++;if(value[i]!==text[i])errors++}
+   last=value;
+   for(let i=0;i<text.length;i++){
+    const span=document.createElement('span');span.textContent=text[i];
+    if(i<value.length){span.style.color=value[i]===text[i]?'#bbfa74':'#ff7777';if(value[i]!==text[i])span.style.background='#71262e'}
+    prompt.append(span)
+   }
+   update()
+  };
+  status.textContent='Ready to type';field.focus();cleanup=()=>clearInterval(interval)
+ }
+ function reaction(){
+  stage.innerHTML='<p>Start a round and wait for the signal. Tap when the panel turns green. Your result is the median of five attempts.</p><button class="target">Start round</button>';
+  const target=find('.target'),times=[];
+  let phase='idle',timer,signal;
+  status.textContent='0 / 5 attempts';
+  function reset(label){clearTimeout(timer);phase='idle';target.style.background='';target.textContent=label}
+  target.onclick=function(){
+   if(phase==='done'){restart();return}
+   if(phase==='idle'){
+    phase='waiting';target.style.background='#762839';target.textContent='Wait for green…';
+    timer=setTimeout(function(){phase='go';target.style.background='#127c44';target.textContent='Tap now!';signal=performance.now()},1500+Math.random()*3000);
+   }else if(phase==='waiting'){reset('Too early! Try again')}
+   else{
+    const ms=Math.round(performance.now()-signal);times.push(ms);
+    reset('Start next attempt');status.textContent=times.length+' / 5 · '+ms+' ms';
+    if(times.length===5){
+     const median=times.sort((a,b)=>a-b)[2];save(median);phase='done';target.textContent='Play again';status.textContent='Median · '+median+' ms'
+    }
+   }
+  };
+  function blur(){if(phase==='waiting'||phase==='go')reset('Resume attempt')}
+  window.addEventListener('blur',blur);cleanup=()=>{clearTimeout(timer);window.removeEventListener('blur',blur)}
+ }
+})();
+</script>
+<style>
+#nightSky{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 75% 35%,#17322955,transparent 52%),radial-gradient(ellipse at bottom left,#15396033,transparent 50%)}
+body{isolation:isolate}
+</style><canvas id="nightSky" aria-hidden="true"></canvas>
+<script>
+(function sky(){
+const c=document.getElementById('nightSky'),g=c.getContext('2d');
+if(!g)return;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+let stars=[],timer,x=-999,y=-999;
+function resize(){
+ c.width=innerWidth;c.height=innerHeight;
+ stars=Array.from({length:Math.min(86,Math.ceil(innerWidth/15))},()=>[Math.random()*c.width,Math.random()*c.height,Math.random()*.6-.3,Math.random()*.6-.3]);
+ draw()
+}
+function draw(){
+ clearTimeout(timer);g.clearRect(0,0,c.width,c.height);
+ function line(a,b,color){
+  const d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(d>155)return;
+  g.globalAlpha=(1-d/155)*.24;g.strokeStyle=color;g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke()
+ }
+ stars.forEach((a,i)=>{
+  a[0]=(a[0]+a[2]+c.width)%c.width;a[1]=(a[1]+a[3]+c.height)%c.height;
+  g.globalAlpha=.5;g.fillStyle='#baffbb';g.fillRect(a[0],a[1],2,2);
+  for(let j=0;j<i;j++)line(a,stars[j],'#83ffb1');
+  line(a,[x,y],'#ff4040')
+ });
+ if(!reduce.matches&&!document.hidden&&!document.querySelector('dialog[open]'))timer=setTimeout(draw,42);
+}
+window.addEventListener('mousemove',e=>{x=e.clientX;y=e.clientY});
+document.documentElement.addEventListener('mouseleave',()=>{x=y=-999});
+window.addEventListener('resize',resize);document.addEventListener('visibilitychange',draw);
+document.addEventListener('close',draw,true);reduce.addEventListener('change',draw);resize()
+})();
+</script></body></html>
